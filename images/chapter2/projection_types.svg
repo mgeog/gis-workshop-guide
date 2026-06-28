@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="'Noto Sans JP','Hiragino Sans',sans-serif">
+  <rect width="760" height="380" fill="#f8f9fa" rx="8"/>
+  <text x="380" y="24" text-anchor="middle" fill="#333" font-size="14" font-weight="bold">投影法の違いと歪み：球体を平面に描き写す方法</text>
+
+  <!-- 上段：投影の概念図 -->
+  <!-- 円柱投影（メルカトル） -->
+  <rect x="20" y="40" width="220" height="150" rx="6" fill="#fff" stroke="#1565C0" stroke-width="1.5"/>
+  <rect x="20" y="40" width="220" height="26" rx="6" fill="#1565C0"/>
+  <rect x="20" y="53" width="220" height="13" fill="#1565C0"/>
+  <text x="130" y="57" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">円柱投影（例：メルカトル）</text>
+
+  <!-- 円柱 -->
+  <ellipse cx="130" cy="90" rx="35" ry="10" fill="none" stroke="#90A4AE" stroke-width="1.5"/>
+  <ellipse cx="130" cy="155" rx="35" ry="10" fill="none" stroke="#90A4AE" stroke-width="1.5"/>
+  <line x1="95" y1="90" x2="95" y2="155" stroke="#90A4AE" stroke-width="1.5"/>
+  <line x1="165" y1="90" x2="165" y2="155" stroke="#90A4AE" stroke-width="1.5"/>
+  <!-- 地球 -->
+  <circle cx="130" cy="122" r="28" fill="#D6EAF8" stroke="#1565C0" stroke-width="1"/>
+  <!-- 投影線 -->
+  <line x1="95"  y1="108" x2="130" y2="108" stroke="#E53935" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="165" y1="108" x2="130" y2="108" stroke="#E53935" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="130" y="186" text-anchor="middle" fill="#555" font-size="10">赤道付近は正確</text>
+  <text x="130" y="198" text-anchor="middle" fill="#C62828" font-size="10">高緯度ほど拡大される</text>
+
+  <!-- 円錐投影 -->
+  <rect x="270" y="40" width="220" height="150" rx="6" fill="#fff" stroke="#E65100" stroke-width="1.5"/>
+  <rect x="270" y="40" width="220" height="26" rx="6" fill="#E65100"/>
+  <rect x="270" y="53" width="220" height="13" fill="#E65100"/>
+  <text x="380" y="57" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">円錐投影（例：アルベルス）</text>
+
+  <!-- 円錐 -->
+  <polygon points="380,68 330,155 430,155" fill="none" stroke="#90A4AE" stroke-width="1.5"/>
+  <!-- 地球 -->
+  <circle cx="380" cy="122" r="28" fill="#D6EAF8" stroke="#E65100" stroke-width="1"/>
+  <text x="380" y="186" text-anchor="middle" fill="#555" font-size="10">中緯度地域（日本など）</text>
+  <text x="380" y="198" text-anchor="middle" fill="#2E7D32" font-size="10">面積の歪みが小さい</text>
+
+  <!-- 方位投影 -->
+  <rect x="520" y="40" width="220" height="150" rx="6" fill="#fff" stroke="#6A1B9A" stroke-width="1.5"/>
+  <rect x="520" y="40" width="220" height="26" rx="6" fill="#6A1B9A"/>
+  <rect x="520" y="53" width="220" height="13" fill="#6A1B9A"/>
+  <text x="630" y="57" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">方位投影（例：正距方位）</text>
+
+  <!-- 平面 -->
+  <ellipse cx="630" cy="148" rx="60" ry="18" fill="none" stroke="#90A4AE" stroke-width="1.5"/>
+  <!-- 地球 -->
+  <circle cx="630" cy="112" r="28" fill="#D6EAF8" stroke="#6A1B9A" stroke-width="1"/>
+  <!-- 投影線 -->
+  <line x1="630" y1="84" x2="630" y2="148" stroke="#E53935" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="630" y="186" text-anchor="middle" fill="#555" font-size="10">中心点から距離が正確</text>
+  <text x="630" y="198" text-anchor="middle" fill="#555" font-size="10">一点からの方位が正しい</text>
+
+  <!-- 下段：実際の地図への影響 -->
+  <rect x="20" y="220" width="720" height="130" rx="6" fill="#fff" stroke="#90A4AE" stroke-width="1.5"/>
+  <rect x="20" y="220" width="720" height="26" rx="6" fill="#37474F"/>
+  <rect x="20" y="233" width="720" height="13" fill="#37474F"/>
+  <text x="380" y="237" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">投影法の使い分け（日本の地図の場合）</text>
+
+  <!-- 4列 -->
+  <line x1="200" y1="246" x2="200" y2="350" stroke="#ddd"/>
+  <line x1="400" y1="246" x2="400" y2="350" stroke="#ddd"/>
+  <line x1="560" y1="246" x2="560" y2="350" stroke="#ddd"/>
+
+  <text x="110" y="264" text-anchor="middle" fill="#333" font-size="11" font-weight="bold">目的</text>
+  <text x="300" y="264" text-anchor="middle" fill="#333" font-size="11" font-weight="bold">推奨投影法</text>
+  <text x="480" y="264" text-anchor="middle" fill="#333" font-size="11" font-weight="bold">EPSGコード</text>
+  <text x="640" y="264" text-anchor="middle" fill="#333" font-size="11" font-weight="bold">理由</text>
+  <line x1="20" y1="270" x2="740" y2="270" stroke="#ddd"/>
+
+  <text x="110" y="285" text-anchor="middle" fill="#333" font-size="10">Web地図・一般公開</text>
+  <text x="300" y="285" text-anchor="middle" fill="#1565C0" font-size="10">Web Mercator</text>
+  <text x="480" y="285" text-anchor="middle" fill="#555" font-size="10">EPSG:3857</text>
+  <text x="640" y="285" text-anchor="middle" fill="#555" font-size="10">Google Maps互換</text>
+  <line x1="20" y1="292" x2="740" y2="292" stroke="#eee"/>
+
+  <text x="110" y="308" text-anchor="middle" fill="#333" font-size="10">面積を比較する地図</text>
+  <text x="300" y="308" text-anchor="middle" fill="#E65100" font-size="10">アルベルス正積円錐</text>
+  <text x="480" y="308" text-anchor="middle" fill="#555" font-size="10">EPSG:6709など</text>
+  <text x="640" y="308" text-anchor="middle" fill="#2E7D32" font-size="10">面積が正確に保たれる</text>
+  <line x1="20" y1="316" x2="740" y2="316" stroke="#eee"/>
+
+  <text x="110" y="332" text-anchor="middle" fill="#333" font-size="10">精密な距離・面積計算</text>
+  <text x="300" y="332" text-anchor="middle" fill="#6A1B9A" font-size="10">平面直角座標系</text>
+  <text x="480" y="332" text-anchor="middle" fill="#555" font-size="10">EPSG:6669〜6687</text>
+  <text x="640" y="332" text-anchor="middle" fill="#6A1B9A" font-size="10">メートル単位で計算可</text>
+  <line x1="20" y1="340" x2="740" y2="340" stroke="#eee"/>
+
+  <text x="110" y="356" text-anchor="middle" fill="#333" font-size="10">論文・学術地図</text>
+  <text x="300" y="356" text-anchor="middle" fill="#333" font-size="10">JGD2011（緯度経度）</text>
+  <text x="480" y="356" text-anchor="middle" fill="#555" font-size="10">EPSG:6668</text>
+  <text x="640" y="356" text-anchor="middle" fill="#555" font-size="10">国内標準・出典明記</text>
+
+  <text x="380" y="372" text-anchor="middle" fill="#555" font-size="12">図2-4　投影法の種類と日本地図への使い分け</text>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="'Noto Sans JP','Hiragino Sans',sans-serif">
+  <rect width="760" height="400" fill="#f8f9fa" rx="8"/>
+  <text x="380" y="26" text-anchor="middle" fill="#333" font-size="14" font-weight="bold">座標参照系（CRS）：地球上の位置を数値で表す仕組み</text>
+
+  <!-- 左上：地球の球体と緯度経度 -->
+  <ellipse cx="160" cy="145" rx="110" ry="110" fill="#D6EAF8" stroke="#1565C0" stroke-width="2"/>
+  <!-- 経線 -->
+  <ellipse cx="160" cy="145" rx="110" ry="30" fill="none" stroke="#1565C0" stroke-width="1" stroke-dasharray="4,3" opacity="0.4"/>
+  <ellipse cx="160" cy="145" rx="60" ry="110" fill="none" stroke="#1565C0" stroke-width="1" stroke-dasharray="4,3" opacity="0.4"/>
+  <!-- 赤道 -->
+  <ellipse cx="160" cy="145" rx="110" ry="30" fill="none" stroke="#E53935" stroke-width="2"/>
+  <text x="278" y="150" fill="#E53935" font-size="10" font-weight="bold">赤道（緯度0°）</text>
+  <!-- 本初子午線 -->
+  <line x1="160" y1="35" x2="160" y2="255" stroke="#E65100" stroke-width="2" stroke-dasharray="4,2"/>
+  <text x="162" y="32" fill="#E65100" font-size="10">本初子午線（経度0°）</text>
+
+  <!-- 東京の点 -->
+  <circle cx="198" cy="100" r="5" fill="#E53935"/>
+  <text x="205" y="98" fill="#333" font-size="10">東京</text>
+  <text x="205" y="111" fill="#555" font-size="9">北緯35.7°</text>
+  <text x="205" y="122" fill="#555" font-size="9">東経139.7°</text>
+  <!-- 緯度線 -->
+  <line x1="160" y1="100" x2="198" y2="100" stroke="#2E7D32" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <!-- 経度線 -->
+  <line x1="198" y1="145" x2="198" y2="100" stroke="#6A1B9A" stroke-width="1.5" stroke-dasharray="3,2"/>
+
+  <!-- 北極 -->
+  <circle cx="160" cy="35" r="3" fill="#1565C0"/>
+  <text x="167" y="38" fill="#1565C0" font-size="10">北極（90°N）</text>
+  <!-- 南極 -->
+  <circle cx="160" cy="255" r="3" fill="#1565C0"/>
+  <text x="167" y="258" fill="#1565C0" font-size="10">南極（90°S）</text>
+
+  <!-- 右上：測地系の比較 -->
+  <rect x="310" y="40" width="420" height="200" rx="6" fill="#fff" stroke="#90A4AE" stroke-width="1.5"/>
+  <rect x="310" y="40" width="420" height="28" rx="6" fill="#455A64"/>
+  <rect x="310" y="55" width="420" height="13" fill="#455A64"/>
+  <text x="520" y="59" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">測地系（Datum）：地球の形をどう近似するか</text>
+
+  <!-- テーブル -->
+  <rect x="320" y="78" width="80" height="20" fill="#ECEFF1"/>
+  <rect x="400" y="78" width="145" height="20" fill="#ECEFF1"/>
+  <rect x="545" y="78" width="90" height="20" fill="#ECEFF1"/>
+  <rect x="635" y="78" width="86" height="20" fill="#ECEFF1"/>
+  <text x="360" y="92" text-anchor="middle" fill="#333" font-size="10" font-weight="bold">EPSGコード</text>
+  <text x="472" y="92" text-anchor="middle" fill="#333" font-size="10" font-weight="bold">名称</text>
+  <text x="590" y="92" text-anchor="middle" fill="#333" font-size="10" font-weight="bold">用途</text>
+  <text x="678" y="92" text-anchor="middle" fill="#333" font-size="10" font-weight="bold">ズレ（東京付近）</text>
+
+  <line x1="320" y1="98" x2="721" y2="98" stroke="#ddd"/>
+  <text x="360" y="113" text-anchor="middle" fill="#333" font-size="10">4326</text>
+  <text x="472" y="113" text-anchor="middle" fill="#333" font-size="10">WGS84</text>
+  <text x="590" y="113" text-anchor="middle" fill="#333" font-size="10">GPS・Google Maps</text>
+  <text x="678" y="113" text-anchor="middle" fill="#2E7D32" font-size="10">基準（0m）</text>
+
+  <line x1="320" y1="120" x2="721" y2="120" stroke="#eee"/>
+  <text x="360" y="135" text-anchor="middle" fill="#333" font-size="10">6668</text>
+  <text x="472" y="135" text-anchor="middle" fill="#333" font-size="10">JGD2000</text>
+  <text x="590" y="135" text-anchor="middle" fill="#333" font-size="10">国土数値情報の標準</text>
+  <text x="678" y="135" text-anchor="middle" fill="#2E7D32" font-size="10">約1cm</text>
+
+  <line x1="320" y1="142" x2="721" y2="142" stroke="#eee"/>
+  <text x="360" y="157" text-anchor="middle" fill="#333" font-size="10">6669〜6687</text>
+  <text x="472" y="157" text-anchor="middle" fill="#333" font-size="10">JGD2011 平面直角</text>
+  <text x="590" y="157" text-anchor="middle" fill="#333" font-size="10">精密な距離・面積計算</text>
+  <text x="678" y="157" text-anchor="middle" fill="#2E7D32" font-size="10">数cm</text>
+
+  <line x1="320" y1="164" x2="721" y2="164" stroke="#eee"/>
+  <text x="360" y="179" text-anchor="middle" fill="#333" font-size="10">3857</text>
+  <text x="472" y="179" text-anchor="middle" fill="#333" font-size="10">Web Mercator</text>
+  <text x="590" y="179" text-anchor="middle" fill="#333" font-size="10">Google Maps タイル</text>
+  <text x="678" y="179" text-anchor="middle" fill="#E65100" font-size="10">面積・形に歪み大</text>
+
+  <line x1="320" y1="186" x2="721" y2="186" stroke="#eee"/>
+  <text x="360" y="201" text-anchor="middle" fill="#999" font-size="10">旧日本測地系</text>
+  <text x="472" y="201" text-anchor="middle" fill="#999" font-size="10">Tokyo Datum</text>
+  <text x="590" y="201" text-anchor="middle" fill="#999" font-size="10">古い地図・古い論文</text>
+  <text x="678" y="201" text-anchor="middle" fill="#E53935" font-size="10">⚠ 約400m</text>
+
+  <line x1="320" y1="208" x2="721" y2="208" stroke="#eee"/>
+  <text x="520" y="228" text-anchor="middle" fill="#C62828" font-size="10">※ 測地系が違うと地物が400m以上ずれる。必ず確認して揃える</text>
+
+  <!-- 下：QGISでの確認方法 -->
+  <rect x="20" y="280" width="720" height="88" rx="6" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1.5"/>
+  <text x="40" y="298" fill="#2E7D32" font-size="12" font-weight="bold">QGISでCRSを確認・変換する</text>
+  <text x="40" y="318" fill="#333" font-size="11">① 確認：レイヤを右クリック →「プロパティ」→「情報」タブ → 「座標参照系」欄でEPSGコードを確認</text>
+  <text x="40" y="336" fill="#333" font-size="11">② 変換して保存：レイヤを右クリック →「エクスポート」→「フィーチャを別名で保存」→「CRS」で変換先を指定</text>
+  <text x="40" y="354" fill="#555" font-size="11">③ プロジェクトのCRS：右下ステータスバーのEPSGコードをクリックして変更（表示のみ。データ自体は変わらない）</text>
+
+  <text x="380" y="390" text-anchor="middle" fill="#555" font-size="12">図2-3　座標参照系の概念と主要な測地系の比較</text>
+</svg>

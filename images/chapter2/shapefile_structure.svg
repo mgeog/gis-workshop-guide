@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="'Noto Sans JP','Hiragino Sans',sans-serif">
+  <rect width="760" height="320" fill="#f8f9fa" rx="8"/>
+  <text x="380" y="26" text-anchor="middle" fill="#333" font-size="14" font-weight="bold">シェープファイルの構成（5ファイルがセット）</text>
+
+  <!-- フォルダアイコン -->
+  <rect x="30" y="44" width="160" height="22" rx="4" fill="#FFA726"/>
+  <rect x="30" y="54" width="160" height="200" rx="4" fill="#FFE0B2" stroke="#FFA726" stroke-width="2"/>
+  <text x="110" y="60" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">📁 N03-20_GML/</text>
+
+  <!-- ファイル一覧 -->
+  <text x="45" y="95"  fill="#C62828" font-size="12" font-family="monospace">N03.shp</text>
+  <text x="45" y="120" fill="#1565C0" font-size="12" font-family="monospace">N03.dbf</text>
+  <text x="45" y="145" fill="#2E7D32" font-size="12" font-family="monospace">N03.shx</text>
+  <text x="45" y="170" fill="#E65100" font-size="12" font-family="monospace">N03.prj</text>
+  <text x="45" y="195" fill="#6A1B9A" font-size="12" font-family="monospace">N03.cpg</text>
+  <text x="45" y="220" fill="#546E7A" font-size="12" font-family="monospace">N03.pdf</text>
+
+  <!-- 矢印と説明カード -->
+  <!-- .shp -->
+  <line x1="190" y1="90" x2="220" y2="90" stroke="#C62828" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="220" y="68" width="500" height="42" rx="6" fill="#FFEBEE" stroke="#C62828" stroke-width="1.5"/>
+  <text x="235" y="86" fill="#C62828" font-size="12" font-weight="bold">.shp　ジオメトリ</text>
+  <text x="235" y="102" fill="#555" font-size="11">点・線・面の座標データが格納されている。これが「形」の本体。</text>
+  <text x="680" y="86" fill="#C62828" font-size="11" font-weight="bold">⚠ 必須</text>
+
+  <!-- .dbf -->
+  <line x1="190" y1="115" x2="220" y2="115" stroke="#1565C0" stroke-width="1.5"/>
+  <rect x="220" y="114" width="500" height="30" rx="6" fill="#E3F2FD" stroke="#1565C0" stroke-width="1.5"/>
+  <text x="235" y="131" fill="#1565C0" font-size="12" font-weight="bold">.dbf　属性テーブル　</text>
+  <text x="380" y="131" fill="#555" font-size="11">市区町村名・コードなど統計データを格納するdBASE形式のファイル</text>
+  <text x="680" y="131" fill="#C62828" font-size="11" font-weight="bold">⚠ 必須</text>
+
+  <!-- .shx -->
+  <line x1="190" y1="140" x2="220" y2="140" stroke="#2E7D32" stroke-width="1.5"/>
+  <rect x="220" y="130" width="500" height="30" rx="6" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1.5"/>
+  <text x="235" y="150" fill="#2E7D32" font-size="12" font-weight="bold">.shx　インデックス　</text>
+  <text x="380" y="150" fill="#555" font-size="11">.shp を高速に読み込むためのインデックスファイル</text>
+  <text x="680" y="150" fill="#C62828" font-size="11" font-weight="bold">⚠ 必須</text>
+
+  <!-- .prj -->
+  <line x1="190" y1="165" x2="220" y2="165" stroke="#E65100" stroke-width="1.5"/>
+  <rect x="220" y="157" width="500" height="30" rx="6" fill="#FFF3E0" stroke="#E65100" stroke-width="1.5"/>
+  <text x="235" y="177" fill="#E65100" font-size="12" font-weight="bold">.prj　座標参照系（CRS）　</text>
+  <text x="400" y="177" fill="#555" font-size="11">座標系の定義（例：EPSG:6668）が記述されたテキストファイル</text>
+  <text x="680" y="177" fill="#E65100" font-size="11" font-weight="bold">推奨</text>
+
+  <!-- .cpg -->
+  <line x1="190" y1="190" x2="220" y2="190" stroke="#6A1B9A" stroke-width="1.5"/>
+  <rect x="220" y="183" width="500" height="30" rx="6" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="1.5"/>
+  <text x="235" y="200" fill="#6A1B9A" font-size="12" font-weight="bold">.cpg　文字コード　</text>
+  <text x="370" y="200" fill="#555" font-size="11">文字コードの指定（例：SHIFT_JIS）。ないと日本語が文字化けする</text>
+  <text x="680" y="200" fill="#E65100" font-size="11" font-weight="bold">推奨</text>
+
+  <!-- .pdf -->
+  <line x1="190" y1="215" x2="220" y2="215" stroke="#546E7A" stroke-width="1.5"/>
+  <rect x="220" y="208" width="500" height="30" rx="6" fill="#ECEFF1" stroke="#546E7A" stroke-width="1.5"/>
+  <text x="235" y="225" fill="#546E7A" font-size="12" font-weight="bold">.pdf　説明書　</text>
+  <text x="330" y="225" fill="#555" font-size="11">フィールドの意味・更新年月日などが記されたドキュメント。必ず確認すること</text>
+  <text x="680" y="225" fill="#2E7D32" font-size="11" font-weight="bold">任意</text>
+
+  <!-- 警告ボックス -->
+  <rect x="220" y="248" width="500" height="44" rx="6" fill="#FFEBEE" stroke="#C62828" stroke-width="2"/>
+  <text x="235" y="265" fill="#C62828" font-size="12" font-weight="bold">⚠ 重要：.shpだけコピーしても開けない！</text>
+  <text x="235" y="283" fill="#555" font-size="11">シェープファイルはフォルダごと扱う。.shp・.dbf・.shxの3つは必ずセット。</text>
+
+  <text x="380" y="308" text-anchor="middle" fill="#555" font-size="12">図2-2　シェープファイルの構成ファイルと役割</text>
+</svg>

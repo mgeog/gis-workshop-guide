@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="'Noto Sans JP', 'Hiragino Sans', sans-serif">
+  <!-- 背景 -->
+  <rect width="800" height="520" fill="#f0f0f0" rx="6"/>
+
+  <!-- タイトルバー -->
+  <rect x="0" y="0" width="800" height="28" fill="#3a3a3a" rx="6"/>
+  <rect x="0" y="14" width="800" height="14" fill="#3a3a3a"/>
+  <text x="400" y="19" text-anchor="middle" fill="#ffffff" font-size="12">QGIS 3.x.x — 無題プロジェクト</text>
+  <circle cx="770" cy="14" r="6" fill="#ff5f57"/>
+  <circle cx="752" cy="14" r="6" fill="#febc2e"/>
+  <circle cx="734" cy="14" r="6" fill="#28c840"/>
+
+  <!-- メニューバー -->
+  <rect x="0" y="28" width="800" height="26" fill="#e8e8e8"/>
+  <rect x="0" y="53" width="800" height="1" fill="#b0b0b0"/>
+  <text x="12" y="45" fill="#222" font-size="12">プロジェクト</text>
+  <text x="82" y="45" fill="#222" font-size="12">編集</text>
+  <text x="120" y="45" fill="#222" font-size="12">表示</text>
+  <text x="158" y="45" fill="#222" font-size="12">レイヤ</text>
+  <text x="203" y="45" fill="#222" font-size="12">設定</text>
+  <text x="245" y="45" fill="#222" font-size="12">プラグイン</text>
+  <text x="315" y="45" fill="#222" font-size="12">ベクタ</text>
+  <text x="360" y="45" fill="#222" font-size="12">ラスタ</text>
+  <text x="408" y="45" fill="#222" font-size="12">データベース</text>
+  <text x="490" y="45" fill="#222" font-size="12">Web</text>
+  <text x="527" y="45" fill="#222" font-size="12">ヘルプ</text>
+
+  <!-- ツールバー -->
+  <rect x="0" y="54" width="800" height="36" fill="#f5f5f5"/>
+  <rect x="0" y="89" width="800" height="1" fill="#b0b0b0"/>
+  <!-- ツールバーアイコン（模式） -->
+  <rect x="8"  y="60" width="24" height="24" rx="3" fill="#fff" stroke="#bbb"/>
+  <rect x="36" y="60" width="24" height="24" rx="3" fill="#fff" stroke="#bbb"/>
+  <rect x="64" y="60" width="24" height="24" rx="3" fill="#fff" stroke="#bbb"/>
+  <rect x="96" y="60" width="24" height="24" rx="3" fill="#fff" stroke="#bbb"/>
+  <rect x="124" y="60" width="24" height="24" rx="3" fill="#fff" stroke="#bbb"/>
+  <line x1="156" y1="60" x2="156" y2="84" stroke="#bbb"/>
+  <rect x="164" y="60" width="24" height="24" rx="3" fill="#fff" stroke="#bbb"/>
+  <rect x="192" y="60" width="24" height="24" rx="3" fill="#fff" stroke="#bbb"/>
+  <rect x="220" y="60" width="24" height="24" rx="3" fill="#fff" stroke="#bbb"/>
+  <line x1="252" y1="60" x2="252" y2="84" stroke="#bbb"/>
+  <rect x="260" y="60" width="24" height="24" rx="3" fill="#4CAF50" stroke="#bbb"/>
+  <rect x="288" y="60" width="24" height="24" rx="3" fill="#fff" stroke="#bbb"/>
+
+  <!-- レイヤパネル -->
+  <rect x="0" y="90" width="200" height="360" fill="#ffffff" stroke="#d0d0d0"/>
+  <rect x="0" y="90" width="200" height="24" fill="#e0e0e0"/>
+  <text x="10" y="107" fill="#333" font-size="12" font-weight="bold">レイヤ</text>
+  <!-- レイヤアイテム -->
+  <rect x="8" y="122" width="14" height="14" fill="#4472C4" rx="2"/>
+  <text x="28" y="133" fill="#222" font-size="11">N03_都道府県界</text>
+  <rect x="8" y="144" width="14" height="14" fill="#ED7D31" rx="2"/>
+  <text x="28" y="155" fill="#222" font-size="11">N03_市区町村界</text>
+  <rect x="8" y="166" width="14" height="8" fill="#70AD47" rx="1"/>
+  <text x="28" y="177" fill="#222" font-size="11">鉄道路線</text>
+  <circle cx="15" cy="195" r="5" fill="#FF0000"/>
+  <text x="28" y="199" fill="#222" font-size="11">都市人口</text>
+
+  <!-- 凡例ラベル -->
+  <rect x="0" y="90" width="200" height="360" fill="none" stroke="#2196F3" stroke-width="2" stroke-dasharray="4"/>
+  <rect x="4" y="66" width="90" height="18" fill="#2196F3" rx="3" opacity="0.85"/>
+  <text x="9" y="79" fill="#fff" font-size="11" font-weight="bold">① レイヤパネル</text>
+
+  <!-- 地図キャンバス -->
+  <rect x="200" y="90" width="500" height="360" fill="#cde9f6"/>
+  <!-- 海 -->
+  <rect x="200" y="90" width="500" height="360" fill="#d6eaf8"/>
+  <!-- 陸地（日本の模式形） -->
+  <polygon points="380,120 430,110 470,130 490,160 510,200 500,250 480,290 450,320 410,330 370,310 340,270 330,230 340,180 360,150" fill="#c8e6c9" stroke="#888" stroke-width="1"/>
+  <polygon points="290,200 320,190 340,210 330,240 300,250 270,230" fill="#c8e6c9" stroke="#888" stroke-width="1"/>
+  <polygon points="480,280 510,270 530,290 520,320 490,330 470,310" fill="#c8e6c9" stroke="#888" stroke-width="1"/>
+  <!-- 境界線 -->
+  <line x1="380" y1="200" x2="430" y2="195" stroke="#666" stroke-width="0.8" stroke-dasharray="2"/>
+  <line x1="430" y1="195" x2="470" y2="210" stroke="#666" stroke-width="0.8" stroke-dasharray="2"/>
+  <line x1="400" y1="230" x2="450" y2="225" stroke="#666" stroke-width="0.8" stroke-dasharray="2"/>
+  <!-- ラベル -->
+  <text x="420" y="230" text-anchor="middle" fill="#333" font-size="11">本州</text>
+  <text x="300" y="225" text-anchor="middle" fill="#333" font-size="10">九州</text>
+  <text x="495" y="305" text-anchor="middle" fill="#333" font-size="10">四国</text>
+
+  <rect x="200" y="90" width="500" height="360" fill="none" stroke="#FF9800" stroke-width="2" stroke-dasharray="4"/>
+  <rect x="204" y="66" width="90" height="18" fill="#FF9800" rx="3" opacity="0.9"/>
+  <text x="209" y="79" fill="#fff" font-size="11" font-weight="bold">② 地図キャンバス</text>
+
+  <!-- ブラウザパネル -->
+  <rect x="700" y="90" width="100" height="360" fill="#fafafa" stroke="#d0d0d0"/>
+  <rect x="700" y="90" width="100" height="24" fill="#e0e0e0"/>
+  <text x="705" y="107" fill="#333" font-size="11" font-weight="bold">ブラウザ</text>
+  <text x="705" y="130" fill="#666" font-size="10">▶ お気に入り</text>
+  <text x="705" y="148" fill="#666" font-size="10">▶ ホーム</text>
+  <text x="705" y="166" fill="#666" font-size="10">▶ XYZ Tiles</text>
+  <text x="705" y="184" fill="#666" font-size="10">▶ WMS/WMTS</text>
+
+  <rect x="700" y="90" width="100" height="360" fill="none" stroke="#9C27B0" stroke-width="2" stroke-dasharray="4"/>
+  <rect x="668" y="66" width="90" height="18" fill="#9C27B0" rx="3" opacity="0.85"/>
+  <text x="673" y="79" fill="#fff" font-size="11" font-weight="bold">③ ブラウザ</text>
+
+  <!-- ツールバーラベル -->
+  <rect x="300" y="42" width="90" height="18" fill="#F44336" rx="3" opacity="0.85"/>
+  <text x="305" y="55" fill="#fff" font-size="11" font-weight="bold">④ ツールバー</text>
+
+  <!-- メニューバーラベル -->
+  <rect x="560" y="30" width="90" height="18" fill="#607D8B" rx="3" opacity="0.85"/>
+  <text x="565" y="43" fill="#fff" font-size="11" font-weight="bold">⑤ メニューバー</text>
+
+  <!-- ステータスバー -->
+  <rect x="0" y="450" width="800" height="28" fill="#e8e8e8" stroke="#b0b0b0"/>
+  <text x="10" y="469" fill="#444" font-size="11">座標： 139.6917, 35.6895　縮尺 1:1,000,000　EPSG:6668</text>
+  <rect x="690" y="454" width="100" height="18" fill="#fff" stroke="#bbb" rx="2"/>
+  <text x="740" y="467" text-anchor="middle" fill="#333" font-size="10">EPSG:6668</text>
+
+  <rect x="560" y="42" width="90" height="18" fill="#607D8B" rx="3" opacity="0"/>
+
+  <!-- ステータスバーラベル -->
+  <rect x="300" y="454" width="110" height="18" fill="#795548" rx="3" opacity="0.85"/>
+  <text x="305" y="467" fill="#fff" font-size="11" font-weight="bold">⑥ ステータスバー</text>
+
+  <!-- キャプション -->
+  <text x="400" y="510" text-anchor="middle" fill="#555" font-size="12">図1-1　QGISの画面構成</text>
+</svg>

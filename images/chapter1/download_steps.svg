@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="'Noto Sans JP', 'Hiragino Sans', sans-serif">
+  <rect width="760" height="320" fill="#f8f9fa" rx="8"/>
+
+  <!-- ステップ1 -->
+  <rect x="20" y="30" width="140" height="80" rx="8" fill="#E3F2FD" stroke="#1565C0" stroke-width="2"/>
+  <circle cx="90" cy="20" r="14" fill="#1565C0"/>
+  <text x="90" y="25" text-anchor="middle" fill="#fff" font-size="14" font-weight="bold">1</text>
+  <text x="90" y="62" text-anchor="middle" fill="#1565C0" font-size="12" font-weight="bold">国土数値情報</text>
+  <text x="90" y="78" text-anchor="middle" fill="#1565C0" font-size="11">サイトにアクセス</text>
+  <text x="90" y="96" text-anchor="middle" fill="#555" font-size="10">nlftp.mlit.go.jp/ksj/</text>
+
+  <!-- 矢印 -->
+  <line x1="160" y1="70" x2="195" y2="70" stroke="#666" stroke-width="2"/>
+  <polygon points="193,65 203,70 193,75" fill="#666"/>
+
+  <!-- ステップ2 -->
+  <rect x="200" y="30" width="140" height="80" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+  <circle cx="270" cy="20" r="14" fill="#2E7D32"/>
+  <text x="270" y="25" text-anchor="middle" fill="#fff" font-size="14" font-weight="bold">2</text>
+  <text x="270" y="62" text-anchor="middle" fill="#2E7D32" font-size="12" font-weight="bold">行政区域を選択</text>
+  <text x="270" y="78" text-anchor="middle" fill="#555" font-size="11">「行政区域データ</text>
+  <text x="270" y="93" text-anchor="middle" fill="#555" font-size="11">（N03）」をクリック</text>
+
+  <!-- 矢印 -->
+  <line x1="340" y1="70" x2="375" y2="70" stroke="#666" stroke-width="2"/>
+  <polygon points="373,65 383,70 373,75" fill="#666"/>
+
+  <!-- ステップ3 -->
+  <rect x="380" y="30" width="140" height="80" rx="8" fill="#FFF3E0" stroke="#E65100" stroke-width="2"/>
+  <circle cx="450" cy="20" r="14" fill="#E65100"/>
+  <text x="450" y="25" text-anchor="middle" fill="#fff" font-size="14" font-weight="bold">3</text>
+  <text x="450" y="58" text-anchor="middle" fill="#E65100" font-size="12" font-weight="bold">全国・最新年度</text>
+  <text x="450" y="74" text-anchor="middle" fill="#555" font-size="11">の行をクリックして</text>
+  <text x="450" y="90" text-anchor="middle" fill="#555" font-size="11">ZIPをダウンロード</text>
+
+  <!-- 矢印 -->
+  <line x1="520" y1="70" x2="555" y2="70" stroke="#666" stroke-width="2"/>
+  <polygon points="553,65 563,70 553,75" fill="#666"/>
+
+  <!-- ステップ4 -->
+  <rect x="560" y="30" width="170" height="80" rx="8" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+  <circle cx="645" cy="20" r="14" fill="#6A1B9A"/>
+  <text x="645" y="25" text-anchor="middle" fill="#fff" font-size="14" font-weight="bold">4</text>
+  <text x="645" y="58" text-anchor="middle" fill="#6A1B9A" font-size="12" font-weight="bold">ZIPを展開</text>
+  <text x="645" y="74" text-anchor="middle" fill="#555" font-size="11">右クリック →</text>
+  <text x="645" y="90" text-anchor="middle" fill="#555" font-size="11">「すべて展開」</text>
+
+  <!-- フォルダ構成の図 -->
+  <rect x="20" y="150" width="720" height="148" rx="8" fill="#fff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="20" y="150" width="720" height="28" rx="8" fill="#37474F"/>
+  <rect x="20" y="163" width="720" height="15" fill="#37474F"/>
+  <text x="380" y="169" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">展開後のフォルダ構成</text>
+
+  <!-- フォルダツリー -->
+  <text x="40" y="198" fill="#333" font-size="13" font-family="monospace">📁 N03-20_GML/</text>
+  <line x1="55" y1="205" x2="55" y2="270" stroke="#bbb" stroke-width="1"/>
+
+  <line x1="55" y1="218" x2="75" y2="218" stroke="#bbb"/>
+  <text x="80" y="222" fill="#C62828" font-size="12" font-family="monospace">N03-20_230101.shp</text>
+  <rect x="390" y="208" width="340" height="18" rx="3" fill="#FFEBEE"/>
+  <text x="400" y="221" fill="#C62828" font-size="11">← ジオメトリ（形状）本体。これだけでは開けない</text>
+
+  <line x1="55" y1="238" x2="75" y2="238" stroke="#bbb"/>
+  <text x="80" y="242" fill="#1565C0" font-size="12" font-family="monospace">N03-20_230101.dbf</text>
+  <rect x="390" y="228" width="340" height="18" rx="3" fill="#E3F2FD"/>
+  <text x="400" y="241" fill="#1565C0" font-size="11">← 属性テーブル（市区町村名・コードなど）</text>
+
+  <line x1="55" y1="258" x2="75" y2="258" stroke="#bbb"/>
+  <text x="80" y="262" fill="#2E7D32" font-size="12" font-family="monospace">N03-20_230101.shx</text>
+  <rect x="390" y="248" width="340" height="18" rx="3" fill="#E8F5E9"/>
+  <text x="400" y="261" fill="#2E7D32" font-size="11">← インデックス（shpを高速に読むために必要）</text>
+
+  <line x1="55" y1="278" x2="75" y2="278" stroke="#bbb"/>
+  <text x="80" y="282" fill="#E65100" font-size="12" font-family="monospace">N03-20_230101.prj</text>
+  <rect x="390" y="268" width="340" height="18" rx="3" fill="#FFF3E0"/>
+  <text x="400" y="281" fill="#E65100" font-size="11">← 座標参照系の定義（CRS情報）</text>
+
+  <text x="380" y="308" text-anchor="middle" fill="#555" font-size="12">図1-2　国土数値情報のダウンロード手順とフォルダ構成</text>
+</svg>
