@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="'Noto Sans JP','Hiragino Sans',sans-serif">
+  <rect width="760" height="340" fill="#f8f9fa" rx="8"/>
+  <text x="380" y="24" text-anchor="middle" fill="#333" font-size="14" font-weight="bold">Leaflet.jsの構成：HTMLファイル1つでWebマップが完成する</text>
+
+  <!-- 左：HTMLファイルの構造 -->
+  <rect x="20" y="40" width="340" height="272" rx="8" fill="#263238"/>
+  <rect x="20" y="40" width="340" height="26" rx="8" fill="#1565C0"/>
+  <rect x="20" y="53" width="340" height="13" fill="#1565C0"/>
+  <text x="190" y="57" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">index.html の構造</text>
+
+  <text x="34" y="82"  fill="#80CBC4" font-size="10" font-family="monospace">&lt;!DOCTYPE html&gt;</text>
+  <text x="34" y="97"  fill="#80CBC4" font-size="10" font-family="monospace">&lt;html lang="ja"&gt;</text>
+  <text x="34" y="112" fill="#80CBC4" font-size="10" font-family="monospace">&lt;head&gt;</text>
+
+  <rect x="34" y="118" width="315" height="18" rx="2" fill="#1565C0" fill-opacity="0.3"/>
+  <text x="44" y="131" fill="#FFE082" font-size="10" font-family="monospace">  &lt;link rel="stylesheet" href="leaflet.css" /&gt;</text>
+
+  <rect x="34" y="140" width="315" height="18" rx="2" fill="#2E7D32" fill-opacity="0.3"/>
+  <text x="44" y="153" fill="#A5D6A7" font-size="10" font-family="monospace">  &lt;style&gt; #map { height:100vh; } &lt;/style&gt;</text>
+
+  <text x="34" y="172" fill="#80CBC4" font-size="10" font-family="monospace">&lt;/head&gt;</text>
+  <text x="34" y="187" fill="#80CBC4" font-size="10" font-family="monospace">&lt;body&gt;</text>
+
+  <rect x="34" y="193" width="315" height="18" rx="2" fill="#E65100" fill-opacity="0.3"/>
+  <text x="44" y="206" fill="#FFCC80" font-size="10" font-family="monospace">  &lt;div id="map"&gt;&lt;/div&gt;</text>
+
+  <rect x="34" y="215" width="315" height="18" rx="2" fill="#1565C0" fill-opacity="0.3"/>
+  <text x="44" y="228" fill="#FFE082" font-size="10" font-family="monospace">  &lt;script src="leaflet.js"&gt;&lt;/script&gt;</text>
+
+  <rect x="34" y="237" width="315" height="50" rx="2" fill="#6A1B9A" fill-opacity="0.3"/>
+  <text x="44" y="252" fill="#CE93D8" font-size="10" font-family="monospace">  &lt;script&gt;</text>
+  <text x="54" y="267" fill="#CE93D8" font-size="10" font-family="monospace">    const map = L.map("map");</text>
+  <text x="54" y="280" fill="#CE93D8" font-size="10" font-family="monospace">    L.tileLayer(...).addTo(map);</text>
+  <text x="44" y="295" fill="#CE93D8" font-size="10" font-family="monospace">  &lt;/script&gt;</text>
+
+  <text x="34" y="308" fill="#80CBC4" font-size="10" font-family="monospace">&lt;/body&gt;&lt;/html&gt;</text>
+
+  <!-- 右：役割の説明 -->
+  <rect x="400" y="40" width="340" height="272" rx="8" fill="#fff" stroke="#90A4AE" stroke-width="1.5"/>
+  <rect x="400" y="40" width="340" height="26" rx="8" fill="#37474F"/>
+  <rect x="400" y="53" width="340" height="13" fill="#37474F"/>
+  <text x="570" y="57" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">各パーツの役割</text>
+
+  <!-- Leaflet CSS -->
+  <rect x="410" y="76" width="320" height="44" rx="4" fill="#E3F2FD" stroke="#1565C0" stroke-width="1"/>
+  <text x="420" y="94"  fill="#1565C0" font-size="11" font-weight="bold">① Leaflet.js CSS</text>
+  <text x="420" y="110" fill="#555" font-size="10">地図UIのスタイル定義（CDNから読み込む）</text>
+
+  <!-- CSS -->
+  <rect x="410" y="128" width="320" height="44" rx="4" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1"/>
+  <text x="420" y="146" fill="#2E7D32" font-size="11" font-weight="bold">② 自分で書くCSS</text>
+  <text x="420" y="162" fill="#555" font-size="10">地図の高さ（height:100vh）を必ず設定する</text>
+
+  <!-- div#map -->
+  <rect x="410" y="180" width="320" height="44" rx="4" fill="#FFF3E0" stroke="#E65100" stroke-width="1"/>
+  <text x="420" y="198" fill="#E65100" font-size="11" font-weight="bold">③ &lt;div id="map"&gt;</text>
+  <text x="420" y="214" fill="#555" font-size="10">地図が表示されるコンテナ（入れ物）</text>
+
+  <!-- Leaflet JS -->
+  <rect x="410" y="232" width="320" height="44" rx="4" fill="#E3F2FD" stroke="#1565C0" stroke-width="1"/>
+  <text x="420" y="250" fill="#1565C0" font-size="11" font-weight="bold">④ Leaflet.js スクリプト</text>
+  <text x="420" y="266" fill="#555" font-size="10">Leafletライブラリ本体（CDNから読み込む）</text>
+
+  <!-- 自分のJS -->
+  <rect x="410" y="284" width="320" height="20" rx="4" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="1"/>
+  <text x="420" y="299" fill="#6A1B9A" font-size="11" font-weight="bold">⑤ 自分で書くJavaScript ← 地図の動作を定義</text>
+
+  <text x="380" y="328" text-anchor="middle" fill="#555" font-size="12">図4-1　Leaflet.jsのHTMLファイル構造（すべて1ファイルで完結）</text>
+</svg>

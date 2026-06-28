@@ -1,0 +1,131 @@
+site_name: GISで地図を作ろう
+site_description: 地理学研究会ワークショップ指南書 — QGIS・Python・Leaflet.jsで学ぶ地図作成入門
+site_author: mgeog
+site_url: https://mgeog.github.io/gis-workshop-guide/
+
+repo_name: mgeog/gis-workshop-guide
+repo_url: https://github.com/mgeog/gis-workshop-guide
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: ja
+  palette:
+    - scheme: default
+      primary: teal
+      accent: cyan
+      toggle:
+        icon: material/brightness-7
+        name: ダークモードに切り替え
+    - scheme: slate
+      primary: teal
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: ライトモードに切り替え
+  font:
+    text: Noto Sans JP
+    code: JetBrains Mono
+  features:
+    - navigation.tabs          # 上部タブナビゲーション
+    - navigation.tabs.sticky   # タブを固定
+    - navigation.sections      # セクションをサイドバーに展開
+    - navigation.expand        # サイドバーを自動展開
+    - navigation.top           # ページトップに戻るボタン
+    - navigation.footer        # 前後ページへのリンク
+    - toc.follow               # 目次が読書位置に追従
+    - search.suggest           # 検索サジェスト
+    - search.highlight         # 検索ハイライト
+    - content.code.copy        # コードブロックにコピーボタン
+    - content.code.annotate    # コードのアノテーション
+  icon:
+    repo: fontawesome/brands/github
+
+plugins:
+  - search:
+      lang: ja
+  - glightbox  # 画像クリックで拡大
+
+markdown_extensions:
+  - admonition           # !!! note / warning などの注釈ボックス
+  - pymdownx.details     # 折りたたみ可能なブロック
+  - pymdownx.superfences # コードブロックのネスト
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true  # タブ切り替え（OS別インストール手順等に使用）
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+      title: 目次
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/mgeog
+      name: GitHub
+  analytics:
+    # Google Analytics を使う場合はここにトラッキングIDを入力
+    # provider: google
+    # property: G-XXXXXXXXXX
+
+nav:
+  - ホーム: index.md
+  - 第0章 はじめに:
+    - chapter0/index.md
+    - GISとは何か: chapter0/what-is-gis.md
+    - この指南書について: chapter0/about.md
+    - 環境準備: chapter0/setup.md
+  - 第1章 QGISで最初の地図を作る:
+    - chapter1/index.md
+    - QGISのインストール: chapter1/install.md
+    - データのダウンロード: chapter1/data.md
+    - シェープファイルを読み込む: chapter1/load.md
+    - コロプレス図を作る: chapter1/choropleth.md
+    - 地図を出力する: chapter1/export.md
+    - やってみよう: chapter1/practice.md
+  - 第2章 データを理解する:
+    - chapter2/index.md
+    - ベクタとラスタ: chapter2/vector-raster.md
+    - ファイル形式: chapter2/formats.md
+    - 座標参照系（CRS）: chapter2/crs.md
+    - 投影法: chapter2/projection.md
+    - 属性テーブルとジョイン: chapter2/join.md
+    - やってみよう: chapter2/practice.md
+  - 第3章 Pythonで地図を作る:
+    - chapter3/index.md
+    - なぜコードで地図を作るのか: chapter3/why-python.md
+    - 環境構築: chapter3/setup.md
+    - GeoPandasでデータを読む: chapter3/geopandas.md
+    - 静的地図を描く: chapter3/static-map.md
+    - CSVとジョインする: chapter3/join.md
+    - やってみよう: chapter3/practice.md
+  - 第4章 インタラクティブ地図を作る:
+    - chapter4/index.md
+    - HTML・CSS・JSの基礎: chapter4/html-basics.md
+    - Leaflet.jsとは: chapter4/leaflet.md
+    - GeoJSONを表示する: chapter4/geojson.md
+    - ポップアップを追加する: chapter4/popup.md
+    - 色分けと凡例: chapter4/style.md
+    - やってみよう: chapter4/practice.md
+  - 第5章 GitHub Pagesで公開する:
+    - chapter5/index.md
+    - GitとGitHubの基礎: chapter5/git-basics.md
+    - リポジトリを作る: chapter5/repository.md
+    - GitHub Pagesで公開する: chapter5/deploy.md
+    - READMEの書き方: chapter5/readme.md
+    - やってみよう: chapter5/practice.md
+  - 付録:
+    - appendix/index.md
+    - データソース一覧: appendix/data-sources.md
+    - よくあるエラー: appendix/troubleshooting.md
+    - 次のステップ: appendix/next-steps.md

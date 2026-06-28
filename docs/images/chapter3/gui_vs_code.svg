@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="'Noto Sans JP','Hiragino Sans',sans-serif">
+  <rect width="760" height="320" fill="#f8f9fa" rx="8"/>
+  <text x="380" y="24" text-anchor="middle" fill="#333" font-size="14" font-weight="bold">GUIとコードの違い：再現性・自動化・記録</text>
+
+  <!-- 左：GUI（QGIS）-->
+  <rect x="20" y="40" width="340" height="250" rx="8" fill="#fff" stroke="#90A4AE" stroke-width="1.5"/>
+  <rect x="20" y="40" width="340" height="28" rx="8" fill="#607D8B"/>
+  <rect x="20" y="55" width="340" height="13" fill="#607D8B"/>
+  <text x="190" y="58" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">QGIS（GUI操作）</text>
+
+  <text x="40" y="85" fill="#333" font-size="11">1. シェープファイルを読み込む</text>
+  <text x="40" y="103" fill="#333" font-size="11">2. レイヤを右クリック → プロパティ</text>
+  <text x="40" y="121" fill="#333" font-size="11">3. シンボロジ → 段階に分けられた</text>
+  <text x="40" y="139" fill="#333" font-size="11">4. 値に「総人口」を選択</text>
+  <text x="40" y="157" fill="#333" font-size="11">5. 色調を選んで「分類」をクリック</text>
+  <text x="40" y="175" fill="#333" font-size="11">6. プリントレイアウトを開く</text>
+  <text x="40" y="193" fill="#333" font-size="11">7. 地図・凡例・タイトルを配置</text>
+  <text x="40" y="211" fill="#333" font-size="11">8. 画像として書き出し</text>
+
+  <rect x="30" y="225" width="320" height="55" rx="4" fill="#FFEBEE"/>
+  <text x="40" y="242" fill="#C62828" font-size="11" font-weight="bold">⚠ 問題点</text>
+  <text x="40" y="258" fill="#555" font-size="10">・手順が記録されない（次回また最初からやり直し）</text>
+  <text x="40" y="272" fill="#555" font-size="10">・データ更新時に全工程を再実行が必要</text>
+
+  <!-- 右：コード（Python）-->
+  <rect x="400" y="40" width="340" height="250" rx="8" fill="#fff" stroke="#2E7D32" stroke-width="2"/>
+  <rect x="400" y="40" width="340" height="28" rx="8" fill="#2E7D32"/>
+  <rect x="400" y="55" width="340" height="13" fill="#2E7D32"/>
+  <text x="570" y="58" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">Python（コード）</text>
+
+  <rect x="410" y="72" width="320" height="148" rx="4" fill="#263238"/>
+  <text x="420" y="90"  fill="#80CBC4" font-size="10" font-family="monospace">import geopandas as gpd</text>
+  <text x="420" y="106" fill="#80CBC4" font-size="10" font-family="monospace">import matplotlib.pyplot as plt</text>
+  <text x="420" y="124" fill="#A5D6A7" font-size="10" font-family="monospace">gdf = gpd.read_file("N03.shp",</text>
+  <text x="420" y="138" fill="#A5D6A7" font-size="10" font-family="monospace">    encoding="shift_jis")</text>
+  <text x="420" y="154" fill="#FFE082" font-size="10" font-family="monospace">gdf = gdf.merge(pop, on="N03_007")</text>
+  <text x="420" y="172" fill="#CE93D8" font-size="10" font-family="monospace">fig, ax = plt.subplots(figsize=(10,12))</text>
+  <text x="420" y="188" fill="#CE93D8" font-size="10" font-family="monospace">gdf.plot(column="総人口", ax=ax,</text>
+  <text x="420" y="202" fill="#CE93D8" font-size="10" font-family="monospace">    scheme="natural_breaks", k=5)</text>
+  <text x="420" y="218" fill="#EF9A9A" font-size="10" font-family="monospace">plt.savefig("output.png", dpi=300)</text>
+
+  <rect x="410" y="228" width="320" height="52" rx="4" fill="#E8F5E9"/>
+  <text x="420" y="245" fill="#2E7D32" font-size="11" font-weight="bold">✅ 利点</text>
+  <text x="420" y="261" fill="#555" font-size="10">・スクリプトを再実行するだけで同じ地図を再現</text>
+  <text x="420" y="275" fill="#555" font-size="10">・データ更新時はファイル名を変えるだけ</text>
+
+  <text x="380" y="308" text-anchor="middle" fill="#555" font-size="12">図3-3　GUIとコードの違い：コードは手順が記録され再現できる</text>
+</svg>

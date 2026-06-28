@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" font-family="'Noto Sans JP', 'Hiragino Sans', sans-serif">
+  <rect width="760" height="280" fill="#f8f9fa" rx="8"/>
+
+  <!-- 左：属性テーブル -->
+  <rect x="20" y="30" width="230" height="200" rx="6" fill="#fff" stroke="#90A4AE" stroke-width="1.5"/>
+  <rect x="20" y="30" width="230" height="28" rx="6" fill="#455A64"/>
+  <rect x="20" y="44" width="230" height="14" fill="#455A64"/>
+  <text x="135" y="50" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">属性テーブル（N03）</text>
+  <!-- ヘッダー -->
+  <rect x="20" y="58" width="115" height="20" fill="#ECEFF1"/>
+  <rect x="135" y="58" width="115" height="20" fill="#ECEFF1"/>
+  <text x="77"  y="72" text-anchor="middle" fill="#333" font-size="11" font-weight="bold">市区町村名</text>
+  <text x="192" y="72" text-anchor="middle" fill="#333" font-size="11" font-weight="bold">総人口（人）</text>
+  <line x1="20" y1="78" x2="250" y2="78" stroke="#ddd"/>
+  <line x1="135" y1="58" x2="135" y2="230" stroke="#ddd"/>
+  <!-- 行 -->
+  <text x="77"  y="95"  text-anchor="middle" fill="#333" font-size="11">千代田区</text>
+  <text x="192" y="95"  text-anchor="middle" fill="#333" font-size="11">66,680</text>
+  <line x1="20" y1="100" x2="250" y2="100" stroke="#eee"/>
+  <text x="77"  y="117" text-anchor="middle" fill="#333" font-size="11">中央区</text>
+  <text x="192" y="117" text-anchor="middle" fill="#333" font-size="11">170,469</text>
+  <line x1="20" y1="122" x2="250" y2="122" stroke="#eee"/>
+  <text x="77"  y="139" text-anchor="middle" fill="#333" font-size="11">港区</text>
+  <text x="192" y="139" text-anchor="middle" fill="#333" font-size="11">259,011</text>
+  <line x1="20" y1="144" x2="250" y2="144" stroke="#eee"/>
+  <text x="77"  y="161" text-anchor="middle" fill="#333" font-size="11">新宿区</text>
+  <text x="192" y="161" text-anchor="middle" fill="#333" font-size="11">346,231</text>
+  <line x1="20" y1="166" x2="250" y2="166" stroke="#eee"/>
+  <text x="77"  y="183" text-anchor="middle" fill="#333" font-size="11">文京区</text>
+  <text x="192" y="183" text-anchor="middle" fill="#333" font-size="11">240,069</text>
+  <line x1="20" y1="188" x2="250" y2="188" stroke="#eee"/>
+  <text x="135" y="210" text-anchor="middle" fill="#999" font-size="11">…（以下続く）</text>
+
+  <!-- 中央：矢印と変換ラベル -->
+  <text x="305" y="125" text-anchor="middle" fill="#333" font-size="12" font-weight="bold">値を</text>
+  <text x="305" y="143" text-anchor="middle" fill="#333" font-size="12" font-weight="bold">色に変換</text>
+  <line x1="260" y1="130" x2="282" y2="130" stroke="#555" stroke-width="2"/>
+  <line x1="328" y1="130" x2="350" y2="130" stroke="#555" stroke-width="2"/>
+  <polygon points="278,124 290,130 278,136" fill="#555"/>
+  <polygon points="346,124 358,130 346,136" fill="#555"/>
+
+  <!-- カラーバー -->
+  <defs>
+    <linearGradient id="colorscale" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   stop-color="#800026"/>
+      <stop offset="20%"  stop-color="#FC4E2A"/>
+      <stop offset="50%"  stop-color="#FD8D3C"/>
+      <stop offset="80%"  stop-color="#FED976"/>
+      <stop offset="100%" stop-color="#FFEDA0"/>
+    </linearGradient>
+  </defs>
+  <rect x="288" y="60" width="28" height="140" fill="url(#colorscale)" rx="3" stroke="#bbb"/>
+  <text x="320" y="68"  fill="#555" font-size="10">多い</text>
+  <text x="320" y="198" fill="#555" font-size="10">少ない</text>
+
+  <!-- 右：コロプレス地図 -->
+  <rect x="360" y="30" width="380" height="210" rx="6" fill="#D6EAF8" stroke="#90A4AE" stroke-width="1.5"/>
+  <text x="550" y="52" text-anchor="middle" fill="#2C3E50" font-size="12" font-weight="bold">コロプレス図（東京23区の例）</text>
+
+  <!-- 区のポリゴン（模式） -->
+  <polygon points="410,80  460,75  480,100 470,130 440,140 410,125" fill="#FED976" stroke="#fff" stroke-width="1.5"/>
+  <text x="445" y="112" text-anchor="middle" fill="#333" font-size="9">千代田</text>
+
+  <polygon points="480,100 520,95  540,120 530,150 500,155 470,130" fill="#FD8D3C" stroke="#fff" stroke-width="1.5"/>
+  <text x="505" y="130" text-anchor="middle" fill="#333" font-size="9">中央</text>
+
+  <polygon points="520,95  570,88  590,115 580,145 550,150 530,150 540,120" fill="#FC4E2A" stroke="#fff" stroke-width="1.5"/>
+  <text x="555" y="123" text-anchor="middle" fill="#fff" font-size="9">港</text>
+
+  <polygon points="410,125 440,140 430,175 400,185 375,165 380,135" fill="#FED976" stroke="#fff" stroke-width="1.5"/>
+  <text x="407" y="158" text-anchor="middle" fill="#333" font-size="9">文京</text>
+
+  <polygon points="440,140 470,130 500,155 490,185 460,195 430,175" fill="#E31A1C" stroke="#fff" stroke-width="1.5"/>
+  <text x="465" y="168" text-anchor="middle" fill="#fff" font-size="9">新宿</text>
+
+  <polygon points="500,155 530,150 560,175 545,205 515,210 490,185" fill="#BD0026" stroke="#fff" stroke-width="1.5"/>
+  <text x="525" y="183" text-anchor="middle" fill="#fff" font-size="9">渋谷</text>
+
+  <polygon points="560,175 590,145 620,160 615,195 580,210 545,205" fill="#800026" stroke="#fff" stroke-width="1.5"/>
+  <text x="583" y="183" text-anchor="middle" fill="#fff" font-size="9">世田谷</text>
+
+  <polygon points="590,115 630,105 650,130 640,160 615,160 590,145" fill="#E31A1C" stroke="#fff" stroke-width="1.5"/>
+  <text x="619" y="137" text-anchor="middle" fill="#fff" font-size="9">目黒</text>
+
+  <polygon points="630,105 680,95  700,120 690,150 660,158 640,160 650,130" fill="#FFEDA0" stroke="#fff" stroke-width="1.5"/>
+  <text x="665" y="130" text-anchor="middle" fill="#333" font-size="9">品川</text>
+
+  <!-- キャプション -->
+  <text x="380" y="262" text-anchor="middle" fill="#555" font-size="12">図1-3　コロプレス図の仕組み：属性値を色に変換して地図に表示する</text>
+</svg>

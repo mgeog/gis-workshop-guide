@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="'Noto Sans JP','Hiragino Sans',sans-serif">
+  <rect width="760" height="380" fill="#f8f9fa" rx="8"/>
+  <text x="380" y="26" text-anchor="middle" fill="#333" font-size="14" font-weight="bold">ベクタデータ vs ラスタデータ</text>
+
+  <!-- 左：ベクタ -->
+  <rect x="20" y="40" width="340" height="300" rx="8" fill="#fff" stroke="#1565C0" stroke-width="2"/>
+  <rect x="20" y="40" width="340" height="32" rx="8" fill="#1565C0"/>
+  <rect x="20" y="58" width="340" height="14" fill="#1565C0"/>
+  <text x="190" y="62" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">ベクタ（Vector）</text>
+
+  <!-- 点 -->
+  <text x="50" y="100" fill="#1565C0" font-size="11" font-weight="bold">点（Point）</text>
+  <circle cx="130" cy="95" r="6" fill="#E53935"/>
+  <circle cx="160" cy="88" r="6" fill="#E53935"/>
+  <circle cx="200" cy="100" r="6" fill="#E53935"/>
+  <circle cx="240" cy="85" r="6" fill="#E53935"/>
+  <text x="270" y="99" fill="#555" font-size="10">例：駅・観測所</text>
+
+  <!-- 線 -->
+  <text x="50" y="138" fill="#1565C0" font-size="11" font-weight="bold">線（Line）</text>
+  <polyline points="120,130 155,125 195,132 235,122 265,130" fill="none" stroke="#E65100" stroke-width="3"/>
+  <text x="270" y="133" fill="#555" font-size="10">例：道路・鉄道</text>
+
+  <!-- 面 -->
+  <text x="50" y="175" fill="#1565C0" font-size="11" font-weight="bold">面（Polygon）</text>
+  <polygon points="120,165 165,158 210,163 225,188 190,205 140,200 118,185" fill="#43A047" fill-opacity="0.4" stroke="#2E7D32" stroke-width="2"/>
+  <text x="240" y="185" fill="#555" font-size="10">例：市区町村</text>
+
+  <!-- 特徴 -->
+  <rect x="35" y="218" width="310" height="108" rx="4" fill="#E3F2FD"/>
+  <text x="50" y="235" fill="#1565C0" font-size="11" font-weight="bold">特徴</text>
+  <text x="50" y="253" fill="#333" font-size="10">• 拡大しても輪郭が滑らか（解像度に依存しない）</text>
+  <text x="50" y="269" fill="#333" font-size="10">• 各地物に属性テーブル（名前・人口など）を持つ</text>
+  <text x="50" y="285" fill="#333" font-size="10">• 点・線・面として地物の「形」を正確に表現</text>
+  <text x="50" y="301" fill="#333" font-size="10">• 行政区域・道路・施設など離散的な地物に向く</text>
+  <text x="50" y="317" fill="#333" font-size="10">• 主な形式：Shapefile・GeoJSON・GeoPackage</text>
+
+  <!-- 右：ラスタ -->
+  <rect x="400" y="40" width="340" height="300" rx="8" fill="#fff" stroke="#E65100" stroke-width="2"/>
+  <rect x="400" y="40" width="340" height="32" rx="8" fill="#E65100"/>
+  <rect x="400" y="58" width="340" height="14" fill="#E65100"/>
+  <text x="570" y="62" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">ラスタ（Raster）</text>
+
+  <!-- グリッド -->
+  <text x="420" y="90" fill="#E65100" font-size="11" font-weight="bold">格子状のセル（ピクセル）</text>
+
+  <!-- グリッド本体 -->
+  <g transform="translate(420, 100)">
+    <!-- セル行列 6×5 -->
+    <rect x="0"   y="0"  width="24" height="24" fill="#FFEDA0" stroke="#fff" stroke-width="1"/>
+    <rect x="24"  y="0"  width="24" height="24" fill="#FED976" stroke="#fff" stroke-width="1"/>
+    <rect x="48"  y="0"  width="24" height="24" fill="#FD8D3C" stroke="#fff" stroke-width="1"/>
+    <rect x="72"  y="0"  width="24" height="24" fill="#E31A1C" stroke="#fff" stroke-width="1"/>
+    <rect x="96"  y="0"  width="24" height="24" fill="#800026" stroke="#fff" stroke-width="1"/>
+    <rect x="120" y="0"  width="24" height="24" fill="#800026" stroke="#fff" stroke-width="1"/>
+
+    <rect x="0"   y="24" width="24" height="24" fill="#FFEDA0" stroke="#fff" stroke-width="1"/>
+    <rect x="24"  y="24" width="24" height="24" fill="#FED976" stroke="#fff" stroke-width="1"/>
+    <rect x="48"  y="24" width="24" height="24" fill="#FD8D3C" stroke="#fff" stroke-width="1"/>
+    <rect x="72"  y="24" width="24" height="24" fill="#FC4E2A" stroke="#fff" stroke-width="1"/>
+    <rect x="96"  y="24" width="24" height="24" fill="#E31A1C" stroke="#fff" stroke-width="1"/>
+    <rect x="120" y="24" width="24" height="24" fill="#BD0026" stroke="#fff" stroke-width="1"/>
+
+    <rect x="0"   y="48" width="24" height="24" fill="#FFEDA0" stroke="#fff" stroke-width="1"/>
+    <rect x="24"  y="48" width="24" height="24" fill="#FED976" stroke="#fff" stroke-width="1"/>
+    <rect x="48"  y="48" width="24" height="24" fill="#FD8D3C" stroke="#fff" stroke-width="1"/>
+    <rect x="72"  y="48" width="24" height="24" fill="#FD8D3C" stroke="#fff" stroke-width="1"/>
+    <rect x="96"  y="48" width="24" height="24" fill="#FC4E2A" stroke="#fff" stroke-width="1"/>
+    <rect x="120" y="48" width="24" height="24" fill="#E31A1C" stroke="#fff" stroke-width="1"/>
+
+    <rect x="0"   y="72" width="24" height="24" fill="#FFEDA0" stroke="#fff" stroke-width="1"/>
+    <rect x="24"  y="72" width="24" height="24" fill="#FFEDA0" stroke="#fff" stroke-width="1"/>
+    <rect x="48"  y="72" width="24" height="24" fill="#FED976" stroke="#fff" stroke-width="1"/>
+    <rect x="72"  y="72" width="24" height="24" fill="#FD8D3C" stroke="#fff" stroke-width="1"/>
+    <rect x="96"  y="72" width="24" height="24" fill="#FD8D3C" stroke="#fff" stroke-width="1"/>
+    <rect x="120" y="72" width="24" height="24" fill="#FC4E2A" stroke="#fff" stroke-width="1"/>
+
+    <!-- 数値ラベル -->
+    <text x="12"  y="16" text-anchor="middle" fill="#555" font-size="9">120</text>
+    <text x="36"  y="16" text-anchor="middle" fill="#555" font-size="9">340</text>
+    <text x="60"  y="16" text-anchor="middle" fill="#fff" font-size="9">890</text>
+    <text x="84"  y="16" text-anchor="middle" fill="#fff" font-size="9">1420</text>
+    <text x="108" y="16" text-anchor="middle" fill="#fff" font-size="9">2100</text>
+    <text x="132" y="16" text-anchor="middle" fill="#fff" font-size="9">2850</text>
+  </g>
+
+  <text x="575" y="198" text-anchor="middle" fill="#555" font-size="10">↑ 各セルに標高値（m）が入っている例</text>
+
+  <!-- 解像度説明 -->
+  <text x="420" y="218" fill="#E65100" font-size="11" font-weight="bold">解像度（1ピクセル = 何m）</text>
+  <rect x="420" y="225" width="60" height="60" fill="#FED976" stroke="#aaa"/>
+  <text x="450" y="258" text-anchor="middle" fill="#333" font-size="9">10m</text>
+  <text x="450" y="272" text-anchor="middle" fill="#666" font-size="9">精細</text>
+
+  <rect x="492" y="235" width="40" height="40" fill="#FD8D3C" stroke="#aaa"/>
+  <text x="512" y="263" text-anchor="middle" fill="#333" font-size="9">30m</text>
+  <text x="512" y="275" text-anchor="middle" fill="#666" font-size="9">標準</text>
+
+  <rect x="545" y="240" width="30" height="30" fill="#E31A1C" stroke="#aaa"/>
+  <text x="560" y="263" text-anchor="middle" fill="#fff" font-size="9">1km</text>
+  <text x="560" y="275" text-anchor="middle" fill="#666" font-size="9">粗い</text>
+
+  <!-- 特徴 -->
+  <rect x="415" y="295" width="310" height="32" rx="4" fill="#FFF3E0"/>
+  <text x="430" y="308" fill="#333" font-size="10">• 標高・気温・衛星画像など連続する現象に向く</text>
+  <text x="430" y="322" fill="#333" font-size="10">• 主な形式：GeoTIFF・NetCDF・PNG（地図タイル）</text>
+
+  <text x="380" y="370" text-anchor="middle" fill="#555" font-size="12">図2-1　ベクタデータ（左）とラスタデータ（右）の違い</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="'Noto Sans JP','Hiragino Sans',sans-serif">
+  <rect width="760" height="300" fill="#f8f9fa" rx="8"/>
+  <text x="380" y="24" text-anchor="middle" fill="#333" font-size="14" font-weight="bold">Gitの基本操作フロー：ファイルの変更履歴を管理する</text>
+
+  <!-- 4つのエリア -->
+  <!-- 作業ディレクトリ -->
+  <rect x="20" y="44" width="150" height="200" rx="8" fill="#E3F2FD" stroke="#1565C0" stroke-width="2"/>
+  <text x="95" y="68" text-anchor="middle" fill="#1565C0" font-size="11" font-weight="bold">作業ディレクトリ</text>
+  <text x="95" y="84" text-anchor="middle" fill="#555" font-size="10">（Working Tree）</text>
+  <text x="95" y="108" text-anchor="middle" fill="#333" font-size="10">📄 index.html</text>
+  <text x="95" y="124" text-anchor="middle" fill="#333" font-size="10">📄 japan.geojson</text>
+  <text x="95" y="140" text-anchor="middle" fill="#333" font-size="10">📄 style.css</text>
+  <text x="95" y="164" text-anchor="middle" fill="#888" font-size="9">↑ 自分が編集する場所</text>
+  <text x="95" y="178" text-anchor="middle" fill="#C62828" font-size="9">（変更はまだ記録されない）</text>
+
+  <!-- ステージ -->
+  <rect x="200" y="44" width="150" height="200" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+  <text x="275" y="68" text-anchor="middle" fill="#2E7D32" font-size="11" font-weight="bold">ステージ</text>
+  <text x="275" y="84" text-anchor="middle" fill="#555" font-size="10">（Index）</text>
+  <text x="275" y="108" text-anchor="middle" fill="#333" font-size="10">✅ index.html</text>
+  <text x="275" y="124" text-anchor="middle" fill="#888" font-size="10">（待機中）</text>
+  <text x="275" y="164" text-anchor="middle" fill="#888" font-size="9">↑ コミット待ちの</text>
+  <text x="275" y="178" text-anchor="middle" fill="#888" font-size="9">変更を一時保存する場所</text>
+
+  <!-- ローカルリポジトリ -->
+  <rect x="380" y="44" width="170" height="200" rx="8" fill="#FFF3E0" stroke="#E65100" stroke-width="2"/>
+  <text x="465" y="68" text-anchor="middle" fill="#E65100" font-size="11" font-weight="bold">ローカルリポジトリ</text>
+  <text x="465" y="84" text-anchor="middle" fill="#555" font-size="10">（Local Repository）</text>
+  <text x="465" y="110" text-anchor="middle" fill="#333" font-size="9">🔵 a3f1c2d 「凡例修正」</text>
+  <text x="465" y="126" text-anchor="middle" fill="#333" font-size="9">🔵 9b7e4f1 「GeoJSON追加」</text>
+  <text x="465" y="142" text-anchor="middle" fill="#333" font-size="9">🔵 f2e8a3b 「initial commit」</text>
+  <text x="465" y="166" text-anchor="middle" fill="#888" font-size="9">↑ 変更履歴が積み重なる</text>
+  <text x="465" y="180" text-anchor="middle" fill="#888" font-size="9">いつでも過去に戻れる</text>
+
+  <!-- GitHub -->
+  <rect x="580" y="44" width="160" height="200" rx="8" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+  <text x="660" y="68" text-anchor="middle" fill="#6A1B9A" font-size="11" font-weight="bold">GitHub</text>
+  <text x="660" y="84" text-anchor="middle" fill="#555" font-size="10">（Remote Repository）</text>
+  <text x="660" y="110" text-anchor="middle" fill="#333" font-size="9">🟣 a3f1c2d 「凡例修正」</text>
+  <text x="660" y="126" text-anchor="middle" fill="#333" font-size="9">🟣 9b7e4f1 「GeoJSON追加」</text>
+  <text x="660" y="142" text-anchor="middle" fill="#333" font-size="9">🟣 f2e8a3b 「initial commit」</text>
+  <text x="660" y="166" text-anchor="middle" fill="#888" font-size="9">↑ ネット上のバックアップ</text>
+  <text x="660" y="180" text-anchor="middle" fill="#888" font-size="9">GitHub Pagesで公開できる</text>
+
+  <!-- 矢印とコマンド -->
+  <!-- git add -->
+  <line x1="170" y1="144" x2="196" y2="144" stroke="#2E7D32" stroke-width="2"/>
+  <polygon points="192,138 204,144 192,150" fill="#2E7D32"/>
+  <rect x="152" y="248" width="88" height="20" rx="3" fill="#2E7D32"/>
+  <text x="196" y="262" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">git add</text>
+  <line x1="196" y1="244" x2="196" y2="200" stroke="#2E7D32" stroke-width="1" stroke-dasharray="3,2"/>
+
+  <!-- git commit -->
+  <line x1="350" y1="144" x2="376" y2="144" stroke="#E65100" stroke-width="2"/>
+  <polygon points="372,138 384,144 372,150" fill="#E65100"/>
+  <rect x="312" y="248" width="110" height="20" rx="3" fill="#E65100"/>
+  <text x="367" y="262" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">git commit</text>
+  <line x1="367" y1="244" x2="367" y2="200" stroke="#E65100" stroke-width="1" stroke-dasharray="3,2"/>
+
+  <!-- git push -->
+  <line x1="550" y1="144" x2="576" y2="144" stroke="#6A1B9A" stroke-width="2"/>
+  <polygon points="572,138 584,144 572,150" fill="#6A1B9A"/>
+  <rect x="484" y="248" width="90" height="20" rx="3" fill="#6A1B9A"/>
+  <text x="529" y="262" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">git push</text>
+  <line x1="529" y1="244" x2="529" y2="200" stroke="#6A1B9A" stroke-width="1" stroke-dasharray="3,2"/>
+
+  <text x="380" y="290" text-anchor="middle" fill="#555" font-size="12">図5-1　Gitの4領域とコマンドの関係</text>
+</svg>

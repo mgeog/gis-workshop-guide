@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="'Noto Sans JP','Hiragino Sans',sans-serif">
+  <rect width="760" height="360" fill="#f8f9fa" rx="8"/>
+  <text x="380" y="24" text-anchor="middle" fill="#333" font-size="14" font-weight="bold">属性ジョインの仕組み：共通のキーで2つのテーブルを結合する</text>
+
+  <!-- 左テーブル：行政区域ポリゴン -->
+  <rect x="20" y="42" width="270" height="190" rx="6" fill="#fff" stroke="#1565C0" stroke-width="2"/>
+  <rect x="20" y="42" width="270" height="26" rx="6" fill="#1565C0"/>
+  <rect x="20" y="55" width="270" height="13" fill="#1565C0"/>
+  <text x="155" y="59" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">行政区域ポリゴン（N03）</text>
+
+  <!-- ヘッダー -->
+  <rect x="20" y="68" width="90" height="20" fill="#E3F2FD"/>
+  <rect x="110" y="68" width="100" height="20" fill="#E3F2FD"/>
+  <rect x="210" y="68" width="80" height="20" fill="#FFF9C4"/>
+  <text x="65"  y="82" text-anchor="middle" fill="#555" font-size="10" font-weight="bold">geometry</text>
+  <text x="160" y="82" text-anchor="middle" fill="#555" font-size="10" font-weight="bold">N03_004（市区町村）</text>
+  <text x="250" y="82" text-anchor="middle" fill="#E65100" font-size="10" font-weight="bold">N03_007（コード）</text>
+  <line x1="20" y1="88" x2="290" y2="88" stroke="#ddd"/>
+  <line x1="110" y1="68" x2="110" y2="232" stroke="#ddd"/>
+  <line x1="210" y1="68" x2="210" y2="232" stroke="#ddd"/>
+
+  <!-- データ行 -->
+  <text x="65"  y="103" text-anchor="middle" fill="#888" font-size="10">▭</text>
+  <text x="160" y="103" text-anchor="middle" fill="#333" font-size="10">千代田区</text>
+  <text x="250" y="103" text-anchor="middle" fill="#E65100" font-size="10" font-weight="bold">13101</text>
+  <line x1="20" y1="108" x2="290" y2="108" stroke="#eee"/>
+
+  <text x="65"  y="123" text-anchor="middle" fill="#888" font-size="10">▭</text>
+  <text x="160" y="123" text-anchor="middle" fill="#333" font-size="10">中央区</text>
+  <text x="250" y="123" text-anchor="middle" fill="#E65100" font-size="10" font-weight="bold">13102</text>
+  <line x1="20" y1="128" x2="290" y2="128" stroke="#eee"/>
+
+  <text x="65"  y="143" text-anchor="middle" fill="#888" font-size="10">▭</text>
+  <text x="160" y="143" text-anchor="middle" fill="#333" font-size="10">港区</text>
+  <text x="250" y="143" text-anchor="middle" fill="#E65100" font-size="10" font-weight="bold">13103</text>
+  <line x1="20" y1="148" x2="290" y2="148" stroke="#eee"/>
+
+  <text x="65"  y="163" text-anchor="middle" fill="#888" font-size="10">▭</text>
+  <text x="160" y="163" text-anchor="middle" fill="#333" font-size="10">新宿区</text>
+  <text x="250" y="163" text-anchor="middle" fill="#E65100" font-size="10" font-weight="bold">13104</text>
+  <line x1="20" y1="168" x2="290" y2="168" stroke="#eee"/>
+
+  <text x="65"  y="183" text-anchor="middle" fill="#888" font-size="10">▭</text>
+  <text x="160" y="183" text-anchor="middle" fill="#333" font-size="10">文京区</text>
+  <text x="250" y="183" text-anchor="middle" fill="#E65100" font-size="10" font-weight="bold">13105</text>
+  <line x1="20" y1="188" x2="290" y2="188" stroke="#eee"/>
+
+  <text x="155" y="215" text-anchor="middle" fill="#999" font-size="10">…（1900行以上）</text>
+
+  <!-- 中央：ジョインキーの照合 -->
+  <text x="380" y="100" text-anchor="middle" fill="#555" font-size="11" font-weight="bold">共通キーで照合</text>
+  <text x="380" y="116" text-anchor="middle" fill="#E65100" font-size="12" font-weight="bold">N03_007 ＝ コード</text>
+  <!-- 矢印 -->
+  <line x1="292" y1="137" x2="340" y2="137" stroke="#E65100" stroke-width="2"/>
+  <polygon points="336,131 348,137 336,143" fill="#E65100"/>
+  <line x1="420" y1="137" x2="468" y2="137" stroke="#E65100" stroke-width="2"/>
+  <polygon points="464,131 476,137 464,143" fill="#E65100"/>
+
+  <!-- 右テーブル：CSV統計 -->
+  <rect x="470" y="42" width="270" height="190" rx="6" fill="#fff" stroke="#2E7D32" stroke-width="2"/>
+  <rect x="470" y="42" width="270" height="26" rx="6" fill="#2E7D32"/>
+  <rect x="470" y="55" width="270" height="13" fill="#2E7D32"/>
+  <text x="605" y="59" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">e-Stat 人口CSV</text>
+
+  <rect x="470" y="68" width="80" height="20" fill="#FFF9C4"/>
+  <rect x="550" y="68" width="95" height="20" fill="#E8F5E9"/>
+  <rect x="645" y="68" width="95" height="20" fill="#E8F5E9"/>
+  <text x="510" y="82" text-anchor="middle" fill="#E65100" font-size="10" font-weight="bold">コード</text>
+  <text x="597" y="82" text-anchor="middle" fill="#555" font-size="10" font-weight="bold">総人口（人）</text>
+  <text x="692" y="82" text-anchor="middle" fill="#555" font-size="10" font-weight="bold">65歳以上人口</text>
+  <line x1="470" y1="88" x2="740" y2="88" stroke="#ddd"/>
+  <line x1="550" y1="68" x2="550" y2="232" stroke="#ddd"/>
+  <line x1="645" y1="68" x2="645" y2="232" stroke="#ddd"/>
+
+  <text x="510" y="103" text-anchor="middle" fill="#E65100" font-size="10" font-weight="bold">13101</text>
+  <text x="597" y="103" text-anchor="middle" fill="#333" font-size="10">66,680</text>
+  <text x="692" y="103" text-anchor="middle" fill="#333" font-size="10">9,892</text>
+  <line x1="470" y1="108" x2="740" y2="108" stroke="#eee"/>
+
+  <text x="510" y="123" text-anchor="middle" fill="#E65100" font-size="10" font-weight="bold">13102</text>
+  <text x="597" y="123" text-anchor="middle" fill="#333" font-size="10">170,469</text>
+  <text x="692" y="123" text-anchor="middle" fill="#333" font-size="10">25,431</text>
+  <line x1="470" y1="128" x2="740" y2="128" stroke="#eee"/>
+
+  <text x="510" y="143" text-anchor="middle" fill="#E65100" font-size="10" font-weight="bold">13103</text>
+  <text x="597" y="143" text-anchor="middle" fill="#333" font-size="10">259,011</text>
+  <text x="692" y="143" text-anchor="middle" fill="#333" font-size="10">43,420</text>
+  <line x1="470" y1="148" x2="740" y2="148" stroke="#eee"/>
+
+  <text x="510" y="163" text-anchor="middle" fill="#E65100" font-size="10" font-weight="bold">13104</text>
+  <text x="597" y="163" text-anchor="middle" fill="#333" font-size="10">346,231</text>
+  <text x="692" y="163" text-anchor="middle" fill="#333" font-size="10">62,411</text>
+  <line x1="470" y1="168" x2="740" y2="168" stroke="#eee"/>
+
+  <text x="510" y="183" text-anchor="middle" fill="#E65100" font-size="10" font-weight="bold">13105</text>
+  <text x="597" y="183" text-anchor="middle" fill="#333" font-size="10">240,069</text>
+  <text x="692" y="183" text-anchor="middle" fill="#333" font-size="10">42,800</text>
+  <line x1="470" y1="188" x2="740" y2="188" stroke="#eee"/>
+
+  <text x="605" y="215" text-anchor="middle" fill="#999" font-size="10">…</text>
+
+  <!-- 下：結合後の結果 -->
+  <rect x="20" y="252" width="720" height="80" rx="6" fill="#fff" stroke="#6A1B9A" stroke-width="2"/>
+  <rect x="20" y="252" width="720" height="24" rx="6" fill="#6A1B9A"/>
+  <rect x="20" y="264" width="720" height="12" fill="#6A1B9A"/>
+  <text x="380" y="268" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">ジョイン後（コロプレス図の作成に使える状態）</text>
+
+  <text x="50"  y="286" fill="#888" font-size="9">geometry</text>
+  <text x="130" y="286" fill="#555" font-size="9" font-weight="bold">N03_004</text>
+  <text x="210" y="286" fill="#E65100" font-size="9" font-weight="bold">N03_007</text>
+  <text x="290" y="286" fill="#2E7D32" font-size="9" font-weight="bold">総人口（人）</text>
+  <text x="410" y="286" fill="#2E7D32" font-size="9" font-weight="bold">65歳以上人口</text>
+  <text x="540" y="286" fill="#6A1B9A" font-size="9" font-weight="bold">高齢化率（計算列）</text>
+  <line x1="20" y1="291" x2="740" y2="291" stroke="#ddd"/>
+
+  <text x="50"  y="308" fill="#888" font-size="9">▭</text>
+  <text x="130" y="308" fill="#333" font-size="9">千代田区</text>
+  <text x="210" y="308" fill="#E65100" font-size="9">13101</text>
+  <text x="290" y="308" fill="#2E7D32" font-size="9">66,680</text>
+  <text x="410" y="308" fill="#2E7D32" font-size="9">9,892</text>
+  <text x="540" y="308" fill="#6A1B9A" font-size="9">14.8%（＝9892÷66680）</text>
+
+  <text x="380" y="348" text-anchor="middle" fill="#555" font-size="12">図2-5　テーブルジョインの仕組み（行政区域コードをキーに結合）</text>
+</svg>

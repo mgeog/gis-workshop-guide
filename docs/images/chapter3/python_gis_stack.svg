@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="'Noto Sans JP','Hiragino Sans',sans-serif">
+  <rect width="760" height="340" fill="#f8f9fa" rx="8"/>
+  <text x="380" y="24" text-anchor="middle" fill="#333" font-size="14" font-weight="bold">PythonによるGISワークフロー：データ取得から地図出力まで</text>
+
+  <!-- フロー -->
+  <!-- Step1 -->
+  <rect x="20" y="50" width="130" height="70" rx="8" fill="#E3F2FD" stroke="#1565C0" stroke-width="2"/>
+  <text x="85" y="75" text-anchor="middle" fill="#1565C0" font-size="12" font-weight="bold">① データ読み込み</text>
+  <text x="85" y="93" text-anchor="middle" fill="#555" font-size="10">geopandas</text>
+  <text x="85" y="107" text-anchor="middle" fill="#555" font-size="10">read_file()</text>
+
+  <!-- 矢印 -->
+  <line x1="150" y1="85" x2="178" y2="85" stroke="#555" stroke-width="2"/>
+  <polygon points="174,79 186,85 174,91" fill="#555"/>
+
+  <!-- Step2 -->
+  <rect x="182" y="50" width="130" height="70" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+  <text x="247" y="75" text-anchor="middle" fill="#2E7D32" font-size="12" font-weight="bold">② 前処理・結合</text>
+  <text x="247" y="93" text-anchor="middle" fill="#555" font-size="10">pandas / geopandas</text>
+  <text x="247" y="107" text-anchor="middle" fill="#555" font-size="10">merge() / zfill()</text>
+
+  <!-- 矢印 -->
+  <line x1="312" y1="85" x2="340" y2="85" stroke="#555" stroke-width="2"/>
+  <polygon points="336,79 348,85 336,91" fill="#555"/>
+
+  <!-- Step3 -->
+  <rect x="344" y="50" width="130" height="70" rx="8" fill="#FFF3E0" stroke="#E65100" stroke-width="2"/>
+  <text x="409" y="75" text-anchor="middle" fill="#E65100" font-size="12" font-weight="bold">③ 空間演算</text>
+  <text x="409" y="93" text-anchor="middle" fill="#555" font-size="10">to_crs() / .area</text>
+  <text x="409" y="107" text-anchor="middle" fill="#555" font-size="10">dissolve() / sjoin()</text>
+
+  <!-- 矢印 -->
+  <line x1="474" y1="85" x2="502" y2="85" stroke="#555" stroke-width="2"/>
+  <polygon points="498,79 510,85 498,91" fill="#555"/>
+
+  <!-- Step4 -->
+  <rect x="506" y="50" width="130" height="70" rx="8" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+  <text x="571" y="75" text-anchor="middle" fill="#6A1B9A" font-size="12" font-weight="bold">④ 地図を描く</text>
+  <text x="571" y="93" text-anchor="middle" fill="#555" font-size="10">matplotlib</text>
+  <text x="571" y="107" text-anchor="middle" fill="#555" font-size="10">.plot() / savefig()</text>
+
+  <!-- 矢印 -->
+  <line x1="636" y1="85" x2="664" y2="85" stroke="#555" stroke-width="2"/>
+  <polygon points="660,79 672,85 660,91" fill="#555"/>
+
+  <!-- Step5 -->
+  <rect x="668" y="50" width="72" height="70" rx="8" fill="#FCE4EC" stroke="#C62828" stroke-width="2"/>
+  <text x="704" y="75" text-anchor="middle" fill="#C62828" font-size="11" font-weight="bold">⑤ 出力</text>
+  <text x="704" y="93" text-anchor="middle" fill="#555" font-size="10">PNG</text>
+  <text x="704" y="107" text-anchor="middle" fill="#555" font-size="10">GeoJSON</text>
+
+  <!-- ライブラリ説明 -->
+  <rect x="20" y="148" width="720" height="170" rx="6" fill="#fff" stroke="#90A4AE" stroke-width="1.5"/>
+  <rect x="20" y="148" width="720" height="26" rx="6" fill="#37474F"/>
+  <rect x="20" y="161" width="720" height="13" fill="#37474F"/>
+  <text x="380" y="165" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">主要ライブラリの役割</text>
+
+  <!-- 4列構成 -->
+  <line x1="200" y1="174" x2="200" y2="318" stroke="#eee"/>
+  <line x1="380" y1="174" x2="380" y2="318" stroke="#eee"/>
+  <line x1="560" y1="174" x2="560" y2="318" stroke="#eee"/>
+
+  <!-- GeoPandas -->
+  <rect x="30" y="178" width="160" height="26" rx="4" fill="#E3F2FD"/>
+  <text x="110" y="196" text-anchor="middle" fill="#1565C0" font-size="12" font-weight="bold">GeoPandas</text>
+  <text x="110" y="216" text-anchor="middle" fill="#333" font-size="10">GISデータの読み込み・</text>
+  <text x="110" y="230" text-anchor="middle" fill="#333" font-size="10">編集・書き出し</text>
+  <text x="110" y="250" text-anchor="middle" fill="#555" font-size="10">Shapefile/GeoJSON対応</text>
+  <text x="110" y="265" text-anchor="middle" fill="#555" font-size="10">CRS変換・空間結合</text>
+  <text x="110" y="285" text-anchor="middle" fill="#888" font-size="9">依存：pandas・shapely</text>
+  <text x="110" y="300" text-anchor="middle" fill="#1565C0" font-size="10" font-weight="bold">→ DataFrameの拡張版</text>
+
+  <!-- Pandas -->
+  <rect x="210" y="178" width="160" height="26" rx="4" fill="#E8F5E9"/>
+  <text x="290" y="196" text-anchor="middle" fill="#2E7D32" font-size="12" font-weight="bold">Pandas</text>
+  <text x="290" y="216" text-anchor="middle" fill="#333" font-size="10">CSV・表データの操作</text>
+  <text x="290" y="230" text-anchor="middle" fill="#333" font-size="10">結合・集計・計算</text>
+  <text x="290" y="250" text-anchor="middle" fill="#555" font-size="10">read_csv()で読み込み</text>
+  <text x="290" y="265" text-anchor="middle" fill="#555" font-size="10">merge()でジョイン</text>
+  <text x="290" y="285" text-anchor="middle" fill="#888" font-size="9">GeoPandasの基盤</text>
+  <text x="290" y="300" text-anchor="middle" fill="#2E7D32" font-size="10" font-weight="bold">→ GISの「属性テーブル」</text>
+
+  <!-- Matplotlib -->
+  <rect x="390" y="178" width="160" height="26" rx="4" fill="#FFF3E0"/>
+  <text x="470" y="196" text-anchor="middle" fill="#E65100" font-size="12" font-weight="bold">Matplotlib</text>
+  <text x="470" y="216" text-anchor="middle" fill="#333" font-size="10">グラフ・地図の描画</text>
+  <text x="470" y="230" text-anchor="middle" fill="#333" font-size="10">PNG/PDF出力</text>
+  <text x="470" y="250" text-anchor="middle" fill="#555" font-size="10">fig, ax = plt.subplots()</text>
+  <text x="470" y="265" text-anchor="middle" fill="#555" font-size="10">gdf.plot(ax=ax)</text>
+  <text x="470" y="285" text-anchor="middle" fill="#888" font-size="9">QGISのレイアウト相当</text>
+  <text x="470" y="300" text-anchor="middle" fill="#E65100" font-size="10" font-weight="bold">→ 静的地図の出力</text>
+
+  <!-- Shapely -->
+  <rect x="570" y="178" width="160" height="26" rx="4" fill="#F3E5F5"/>
+  <text x="650" y="196" text-anchor="middle" fill="#6A1B9A" font-size="12" font-weight="bold">Shapely</text>
+  <text x="650" y="216" text-anchor="middle" fill="#333" font-size="10">幾何学的な計算</text>
+  <text x="650" y="230" text-anchor="middle" fill="#333" font-size="10">点・線・面の操作</text>
+  <text x="650" y="250" text-anchor="middle" fill="#555" font-size="10">Point() / Polygon()</text>
+  <text x="650" y="265" text-anchor="middle" fill="#555" font-size="10">intersects() / union()</text>
+  <text x="650" y="285" text-anchor="middle" fill="#888" font-size="9">GeoPandasが内部で使用</text>
+  <text x="650" y="300" text-anchor="middle" fill="#6A1B9A" font-size="10" font-weight="bold">→ 直接触れることは少ない</text>
+
+  <text x="380" y="330" text-anchor="middle" fill="#555" font-size="12">図3-1　PythonのGISライブラリスタックとワークフロー</text>
+</svg>
